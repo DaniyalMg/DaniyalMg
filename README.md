@@ -173,7 +173,7 @@ I'm **Daniyal Naderi**, a **Full-Stack & Backend Engineer** specializing in **Py
   <br/>
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaniyalMg&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&langs_count=8" alt="Top Languages" />
   <br/><br/>
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=DaniyalMg&theme=tokyo-night&bg_color=1a1b26&color=7aa2f7&line=bb9af7&point=7dcfff&area=true&hide_border=true" alt="Daniyal's Activity Graph" />
+  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DaniyalMg&theme=tokyonight" alt="Daniyal's Contribution Activity" />
 </div>
 
 ---
